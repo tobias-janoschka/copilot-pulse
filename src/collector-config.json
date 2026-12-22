@@ -1,0 +1,12 @@
+{
+  "tools": {
+    "reads": ["view", "rg", "glob", "grep", "semantic_search"],
+    "edits": ["edit", "create", "apply_patch"],
+    "commands": ["powershell", "bash", "read_powershell", "stop_powershell"],
+    "agents": ["task", "read_agent", "write_agent", "list_agents"],
+    "research": ["web_search", "web_fetch"],
+    "browser": ["openBrowserPage", "readPage", "runPlaywrightCode", "screenshotPage"]
+  },
+  "tokenFields": ["inputTokens", "outputTokens", "cacheReadTokens", "cacheWriteTokens", "reasoningTokens"],
+  "templateMarker": "<!-- LOCAL SNAPSHOT -->"
+}

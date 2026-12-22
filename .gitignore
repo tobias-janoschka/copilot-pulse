@@ -1,0 +1,4 @@
+/src/my-usage.html
+/src/my-usage.*.tmp
+/src/.pulse-test-*/
+__pycache__/
